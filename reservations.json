@@ -1,0 +1,8 @@
+[
+    {"name": "Model Training", "start": 9, "end":12, "priority":50},
+    {"name": "Fine-Tuning", "start": 10, "end":13, "priority":10},
+    {"name": "Inference", "start": 12, "end":14, "priority":40},
+    {"name": "Benchmarking", "start": 12, "end":15, "priority":70},
+    {"name": "Model Evaluation", "start": 15, "end":17, "priority":30}
+
+]
