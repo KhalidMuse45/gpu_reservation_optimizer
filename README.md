@@ -27,3 +27,16 @@ Space: O(n)
 
 Next, I plan to retrieve the actual reservations that make up the
 optimal schedule.
+
+
+
+### Session 2 
+
+I updated the algorithm to return the accepted reservations
+instead of only returning the maximum priority.
+
+I worked backward through the DP array to determine which
+reservations were selected.
+
+I also added three unit tests covering the sample dataset,
+empty inputs, and overlapping reservations. All three tests passed.
